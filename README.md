@@ -19,22 +19,37 @@ I’m a data engineer at Kontur. I build and migrate the pipelines behind analyt
 
 ## Toolbox
 
-**Languages**
+**ML & modeling**
 
 ![Python](https://img.shields.io/badge/Python-2f363d?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-2f363d?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-2f363d?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-2f363d?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-2f363d?style=flat-square&logo=scikitlearn&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-2f363d?style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-2f363d?style=flat-square)
 
 **Data platform**
 
+![SQL](https://img.shields.io/badge/SQL-2f363d?style=flat-square)
+![Trino](https://img.shields.io/badge/Trino-2f363d?style=flat-square&logo=trino&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-2f363d?style=flat-square)
 ![Airflow](https://img.shields.io/badge/Airflow-2f363d?style=flat-square&logo=apacheairflow&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2f363d?style=flat-square&logo=postgresql&logoColor=white)
 ![Greenplum](https://img.shields.io/badge/Greenplum-2f363d?style=flat-square)
 ![ClickHouse](https://img.shields.io/badge/ClickHouse-2f363d?style=flat-square&logo=clickhouse&logoColor=white)
+![S3](https://img.shields.io/badge/S3-2f363d?style=flat-square)
 
 **Engineering and analytics**
 
+![Git](https://img.shields.io/badge/Git-2f363d?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2f363d?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2f363d?style=flat-square&logo=githubactions&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-2f363d?style=flat-square&logo=gitlab&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-2f363d?style=flat-square&logo=fastapi&logoColor=white)
+![Poetry](https://img.shields.io/badge/Poetry-2f363d?style=flat-square&logo=poetry&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-2f363d?style=flat-square&logo=pytest&logoColor=white)
+![mypy](https://img.shields.io/badge/mypy-2f363d?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-2f363d?style=flat-square&logo=claudecode&logoColor=white)
 ![Superset](https://img.shields.io/badge/Superset-2f363d?style=flat-square&logo=apachesuperset&logoColor=white)
 
 ## How I work
@@ -46,4 +61,3 @@ I’m a data engineer at Kontur. I build and migrate the pipelines behind analyt
 I’m developing my skills in Spark performance tuning and in designing pipelines with data freshness checks and clear recovery procedures.
 
 Happy to talk about data warehouse architecture, migrations, and data quality. [Telegram](https://t.me/kirill_masaev)
-
