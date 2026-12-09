@@ -19,10 +19,23 @@ I’m a data engineer at Kontur. I build and migrate the pipelines behind analyt
 
 ## Toolbox
 
-- **Languages** — SQL, Python
-- **Transformations and orchestration** — dbt, Apache Airflow
-- **Databases** — PostgreSQL, Greenplum, ClickHouse
-- **Engineering and analytics** — GitLab, Apache Superset
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-2f363d?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2f363d?style=flat-square)
+
+**Data platform**
+
+![dbt](https://img.shields.io/badge/dbt-2f363d?style=flat-square)
+![Airflow](https://img.shields.io/badge/Airflow-2f363d?style=flat-square&logo=apacheairflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2f363d?style=flat-square&logo=postgresql&logoColor=white)
+![Greenplum](https://img.shields.io/badge/Greenplum-2f363d?style=flat-square)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-2f363d?style=flat-square&logo=clickhouse&logoColor=white)
+
+**Engineering and analytics**
+
+![GitLab](https://img.shields.io/badge/GitLab-2f363d?style=flat-square&logo=gitlab&logoColor=white)
+![Superset](https://img.shields.io/badge/Superset-2f363d?style=flat-square&logo=apachesuperset&logoColor=white)
 
 ## How I work
 
@@ -33,3 +46,4 @@ I’m a data engineer at Kontur. I build and migrate the pipelines behind analyt
 I’m developing my skills in Spark performance tuning and in designing pipelines with data freshness checks and clear recovery procedures.
 
 Happy to talk about data warehouse architecture, migrations, and data quality. [Telegram](https://t.me/kirill_masaev)
+
